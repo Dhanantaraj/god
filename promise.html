@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday Wish | My Love</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root {
+            --olive: #68734b;
+            --dark-olive: #414b31;
+            --light-olive: #eef0e7;
+            --grey: #777b75;
+            --white: #ffffff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #f8f9f6;
+            color: #33382f;
+
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Navbar */
+
+        .navbar {
+            background: white;
+            padding: 17px 0;
+            border-bottom: 1px solid #e9ebe5;
+        }
+
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            color: var(--dark-olive);
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        .navbar-brand:hover {
+            color: var(--olive);
+        }
+
+        .back-link {
+            color: var(--grey);
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .back-link:hover {
+            color: var(--olive);
+        }
+
+        /* Main Section */
+
+        .wish-section {
+            flex: 1;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 45px 15px;
+        }
+
+        /* Wish Card */
+
+        .wish-card {
+            width: 100%;
+            max-width: 470px;
+
+            background: white;
+            border: 1px solid #e5e8df;
+            border-radius: 22px;
+
+            padding: 35px 40px;
+
+            text-align: center;
+
+            box-shadow: 0 8px 30px rgba(50, 60, 40, 0.07);
+        }
+
+        /* Card Header */
+
+        .wish-icon {
+            width: 65px;
+            height: 65px;
+
+            background: var(--light-olive);
+            color: var(--olive);
+
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 30px;
+
+            margin: 0 auto 20px;
+        }
+
+        .wish-label {
+            color: var(--olive);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 4px;
+        }
+
+        .wish-card h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 35px;
+            color: var(--dark-olive);
+            margin-top: 14px;
+        }
+
+        .wish-subtitle {
+            color: var(--grey);
+            font-size: 14px;
+            margin-top: 10px;
+        }
+
+        /* Divider */
+
+        .divider {
+            width: 45px;
+            height: 2px;
+            background: var(--olive);
+            margin: 23px auto;
+        }
+
+        /* Wish Content */
+
+        .wish-card h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+            color: var(--dark-olive);
+            margin-bottom: 18px;
+        }
+
+        .wish-text {
+            color: var(--grey);
+            font-size: 14px;
+            line-height: 1.9;
+            margin-bottom: 16px;
+        }
+
+        /* Special Message */
+
+        .special-message {
+            background: var(--light-olive);
+            border-radius: 14px;
+            padding: 17px 15px;
+            margin-top: 22px;
+        }
+
+        .special-message p {
+            color: var(--dark-olive);
+            font-family: 'Playfair Display', serif;
+            font-size: 16px;
+            line-height: 1.8;
+            margin: 0;
+        }
+
+        /* Signature */
+
+        .signature {
+            margin-top: 25px;
+        }
+
+        .signature h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--dark-olive);
+            font-size: 20px;
+        }
+
+        .signature p {
+            color: var(--grey);
+            font-size: 13px;
+            margin-top: 5px;
+        }
+
+        /* Button */
+
+        .wish-btn {
+            display: inline-block;
+            background: var(--olive);
+            color: white;
+
+            padding: 11px 27px;
+            border-radius: 30px;
+
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 600;
+
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .wish-btn:hover {
+            background: var(--dark-olive);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        /* Footer */
+
+        footer {
+            text-align: center;
+            padding: 20px 15px;
+            color: var(--grey);
+            font-size: 12px;
+        }
+
+        /* Mobile */
+
+        @media(max-width: 576px) {
+
+            .wish-section {
+                padding: 30px 15px;
+            }
+
+            .wish-card {
+                padding: 30px 23px;
+                border-radius: 18px;
+            }
+
+            .wish-card h1 {
+                font-size: 30px;
+            }
+
+            .wish-card h2 {
+                font-size: 21px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav class="navbar">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                ♡ My Love
+            </a>
+
+            <a href="collection.html" class="back-link">
+                ← Back
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Birthday Wish Section -->
+
+    <section class="wish-section">
+
+        <div class="wish-card">
+
+            <!-- Card Header -->
+
+            <div class="wish-icon">
+                ♡
+            </div>
+
+            <small class="wish-label">
+                A SPECIAL DAY
+            </small>
+
+            <h1>Happy Birthday!</h1>
+
+            <p class="wish-subtitle">
+                A beautiful day for a beautiful person.
+            </p>
+
+
+            <div class="divider"></div>
+
+
+            <!-- Birthday Message -->
+
+            <h2>Dear My Love ♡</h2>
+
+            <p class="wish-text">
+
+                Happy Birthday to you!
+
+                Today is a special day because someone
+                as wonderful as you came into this world.
+
+                I hope your life is always filled with
+                happiness, love, laughter and beautiful memories.
+
+            </p>
+
+            <p class="wish-text">
+
+                May all your dreams come true.
+                May you always find reasons to smile
+                and never lose the beautiful person
+                you are.
+
+            </p>
+
+
+            <!-- Special Message -->
+
+            <div class="special-message">
+
+                <p>
+                    "You deserve all the happiness
+                    this beautiful world has to offer."
+                </p>
+
+            </div>
+
+
+            <!-- Signature -->
+
+            <div class="signature">
+
+                <h3>With Lots of Love ♡</h3>
+
+                <p>
+                    Forever wishing the best for you.
+                </p>
+
+            </div>
+
+
+        
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        Made with ♡ just for My Love
+
+    </footer>
+
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
+```
